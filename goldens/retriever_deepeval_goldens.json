@@ -1,0 +1,92 @@
+[
+  {
+    "id": "g001",
+    "query": "How should logging stay non-blocking, durable, queryable while storing user input, output, metadata using Langsmith?",
+    "ideal_answer": "Logging must be non-blocking by running concurrently with the chatbot operation to avoid latency increases. It should be durable and queryable by using Langsmith, which stores user input, output, and metadata in a data warehouse-style structure for efficient querying.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g002",
+    "query": "What if monthly feedback automatically refines the LLM Ops course structure?",
+    "ideal_answer": "Monthly feedback is already planned to iteratively refine the program, including LLM Ops, by incorporating participant input each month—functioning like a machine learning model updated with new data.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g003",
+    "query": "How does query routing to vec DB, retriever top-5, and generator integration produce answers?",
+    "ideal_answer": "The query is routed to the vector database, which retrieves the top 4–5 most relevant documents. The retriever combines the user's question with this context, and the generator uses both to produce the final answer.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g004",
+    "query": "How do 0.2 leaderboard gaps obscure true model capability amid hidden benchmark weightages?",
+    "ideal_answer": "Hidden benchmark inclusion/exclusion and unspecified weightage prevent interpreting 0.2 leaderboard gaps as meaningful. As context shows, a 0.2 difference (e.g., 84.3 vs 84.1) can reorder models from 3rd to 5th place without reflecting actual capability differences, making such gaps unreliable for application decisions when transparency is lacking.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g005",
+    "query": "Compare MC2 per-question probability addition with overall score averaging.",
+    "ideal_answer": "MC2 calculates per-question scores by adding the probabilities of all correct options, then averages these individual question scores across all questions to determine the overall score.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g006",
+    "query": "Probe LLM knowledge contamination via MMLU's public MCQ set.",
+    "ideal_answer": "MMLU, introduced in 2020, contains 14,000 MCQs across 57 subjects used to assess LLM knowledge via accuracy. However, its public availability causes training data contamination, where subsequent models artificially inflate scores by memorizing answers, undermining the benchmark's validity for measuring true knowledge.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g007",
+    "query": "Compare public LLM vs on-premise for latency, cost, deployment constraints.",
+    "ideal_answer": "Public LLMs typically have lower upfront cost and simpler deployment but may incur higher latency from network calls and ongoing per-token pricing. On-premise LLMs reduce latency via local inference, can lower costs at scale with owned hardware, but require significant upfront investment, maintenance, and impose stricter deployment constraints like hardware requirements and data sovereignty.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g008",
+    "query": "How does RAG pipeline triad evaluate retriever-generator output via question-context relevance and answer-context faithfulness?",
+    "ideal_answer": "The RAG triad evaluates the pipeline using three components: the user's question, the retrieved context, and the generated answer. It measures two key metrics: context relevance, which assesses whether the retrieved context is relevant to the user's question, and faithfulness, which checks if the generated answer is consistent with and supported by the retrieved context.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g009",
+    "query": "Suppose online eval flagged issue. How would offline eval verify correctness?",
+    "ideal_answer": "Offline evaluation verifies correctness by enabling detailed answer-key validation, marking-scheme review, and edge-case handling, unlike online evaluation which only confirms if the application is working normally and cannot guarantee correctness.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g010",
+    "query": "Explain rationale for text-to-SQL, avoiding RAG with constant DB schema and no external data.",
+    "ideal_answer": "Text-to-SQL avoids RAG because the database schema is constant and no external documents are provided. With a fixed schema as the only structural reference, the model directly maps natural language queries to SQL without retrieval, ensuring accurate query generation based solely on the predefined schema.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g011",
+    "query": "Today's session has no prerequisites, but playlist requires LLME app development.",
+    "ideal_answer": "Confirmed: today's session has no prerequisites, but the playlist requires developing LLM-based applications such as RAG and small agents.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g012",
+    "query": "How does first step log PII in Langsmith before evaluating computed captured signals?",
+    "ideal_answer": "The first step logs all data, including PII such as phone numbers, card numbers, date of birth, and Aadhaar numbers, by masking sensitive information and storing it in Langsmith before evaluating computed or captured signals.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g013",
+    "query": "Eval suite runs via run evals.py one-by-one, generating report for regression testing.",
+    "ideal_answer": "The eval suite runs via run evals.py, which executes test files one-by-one and generates a regression report to objectively verify if the new software version is better than the previous.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g014",
+    "query": "Configure LLM judge: API key, temp, rubric for halluc detection, output fmt, tracing or dataset?",
+    "ideal_answer": "Configure LLM judge by providing API key, setting temperature for creativity, defining a rubric for hallucination detection, selecting output format, and choosing to evaluate on tracing logs or a dataset.",
+    "source": "TODO-verify"
+  },
+  {
+    "id": "g015",
+    "query": "How does LLM confidently propagate training misconceptions, breaching alignment and enabling hallucination, lying, cheating?",
+    "ideal_answer": "LLMs propagate training misconceptions confidently because they generate answers based on patterns learned from training data, which may contain false or misleading information. Since alignment requires outputs to adhere to human values—avoiding hallucination, lying, and cheating—relying on such misconception-filled data causes the model to confidently output content that breaches alignment, thereby enabling hallucination, lying, and cheating.",
+    "source": "TODO-verify"
+  }
+]

@@ -1,0 +1,25 @@
+# Secrets / local config
+.env
+.env.*
+!.env.example
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local vector store & eval artifacts
+chroma_store/
+.deepeval/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
